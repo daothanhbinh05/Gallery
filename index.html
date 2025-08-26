@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vietnam Travel Gallery - Khám phá vẻ đẹp Việt Nam</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(to bottom, #e6f7ff, #ffffff);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #1a75bc;
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 20px;
+            color: #1a75bc;
+            text-align: center;
+        }
+        
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        figure {
+            margin: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: white;
+            position: relative;
+        }
+        
+        figure:hover, figure:focus {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            outline: none;
+        }
+        
+        figure img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 3px solid #1a75bc;
+        }
+        
+        figcaption {
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+            color: #1a75bc;
+            background: white;
+        }
+        
+        .highlight {
+            border: 3px solid #ff6b6b !important;
+            transform: scale(1.03);
+        }
+        
+        .description {
+            padding: 0 15px 15px;
+            font-size: 0.95rem;
+            color: #555;
+            text-align: center;
+        }
+        
+        .instructions {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 40px;
+            border-left: 5px solid #1a75bc;
+        }
+        
+        .instructions h3 {
+            color: #1a75bc;
+            margin-bottom: 15px;
+        }
+        
+        .instructions ul {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .validation-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .validation-links a {
+            color: #1a75bc;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .validation-links a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Vietnam Travel Gallery</h1>
+            <p>Khám phá vẻ đẹp đa dạng của Việt Nam</p>
+        </header>
+        
+        <div class="intro">
+            <p>Chào mừng bạn đến với bộ sưu tập hình ảnh về những địa điểm du lịch tuyệt vời của Việt Nam. Gallery này được thiết kế để tương tác bằng cả chuột và bàn phím, đáp ứng các tiêu chuẩn accessibility.</p>
+        </div>
+        
+        <h2>Danh lam thắng cảnh Việt Nam</h2>
+        
+        <div class="gallery">
+            <figure tabindex="0">
+                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Vịnh Hạ Long - Di sản thiên nhiên thế giới với hàng nghìn hòn đảo đá vôi">
+                <figcaption>Vịnh Hạ Long</figcaption>
+                <div class="description">Di sản thiên nhiên thế giới tại Quảng Ninh</div>
+            </figure>
+            
+            <figure tabindex="0">
+                <img src="https://ss-images.saostar.vn/wp700/2025/5/17/pc/1747483581177/tvfnaudfnh1-xcmfw6w7ub2-dod2f79uyb3.jpg" alt="Phố cổ Hội An - Thành phố đèn lồng với kiến trúc cổ tuyệt đẹp">
+                <figcaption>Phố cổ Hội An</figcaption>
+                <div class="description">Di sản văn hóa thế giới tại Quảng Nam</div>
+            </figure>
+            
+            <figure tabindex="0">
+                <img src="https://images.vietnamtourism.gov.vn/vn//images/2021/Thang_5/mu_cang_chai_resize.jpg">
+                <figcaption>Ruộng bậc thang Mù Căng Chải</figcaption>
+                <div class="description">Danh thắng quốc gia tại Yên Bái</div>
+            </figure>
+            
+            <figure tabindex="0">
+                <img src="https://suckhoedoisong.qltns.mediacdn.vn/thumb_w/640/324455921873985536/2022/10/5/hang-son-doong-quang-binh-hang-dong-lon-nhat-the-gioi-hinh4-848x530-16649303939522043678324.jpg" alt="Hang Sơn Đoòng - Hang động tự nhiên lớn nhất thế giới tại Quảng Bình">
+                <figcaption>Hang Sơn Đoòng</figcaption>
+                <div class="description">Hang động tự nhiên lớn nhất thế giới</div>
+            </figure>
+            
+            <figure tabindex="0">
+                <img src="https://tourmientay.vn/admincp/MOTATTINTUC/NhieuAnh/khong-gian-buon-ban-tai-cho-noi-cai-rang-20240827205921184.jpg" alt="Chợ nổi Cái Răng - Nét văn hóa đặc trưng miền Tây sông nước">
+                <figcaption>Chợ nổi Cái Răng</figcaption>
+                <div class="description">Nét văn hóa đặc trưng miền Tây tại Cần Thơ</div>
+            </figure>
+            
+            <figure tabindex="0">
+                <img src="https://cdn2.tuoitre.vn/471584752817336320/2023/4/18/tp-nha-trang-16818161974101240202452.jpeg" alt="Biển Nha Trang - Bãi biển tuyệt đẹp với cát trắng và nước trong xanh">
+                <figcaption>Biển Nha Trang</figcaption>
+                <div class="description">Một trong những bãi biển đẹp nhất Việt Nam</div>
+            </figure>
+        </div>
+        
+       
+    <script>
+        // Hàm thêm tabindex cho tất cả các figure
+        function addTabIndexToFigures() {
+            console.log("Adding tabindex to all figures...");
+            const figures = document.querySelectorAll('figure');
+            
+            for (let i = 0; i < figures.length; i++) {
+                figures[i].setAttribute('tabindex', '0');
+                console.log(`Added tabindex to figure ${i+1}`);
+            }
+        }
+        
+        // Hàm xử lý khi phần tử được focus
+        function handleFocus(event) {
+            event.currentTarget.classList.add('highlight');
+            console.log('Element focused: ' + event.currentTarget.querySelector('figcaption').textContent);
+        }
+        
+        // Hàm xử lý khi phần tử mất focus
+        function handleBlur(event) {
+            event.currentTarget.classList.remove('highlight');
+            console.log('Element blurred: ' + event.currentTarget.querySelector('figcaption').textContent);
+        }
+        
+        // Hàm xử lý khi di chuột vào phần tử
+        function handleMouseOver(event) {
+            event.currentTarget.classList.add('highlight');
+            console.log('Mouse over: ' + event.currentTarget.querySelector('figcaption').textContent);
+        }
+        
+        // Hàm xử lý khi di chuột ra khỏi phần tử
+        function handleMouseLeave(event) {
+            event.currentTarget.classList.remove('highlight');
+            console.log('Mouse leave: ' + event.currentTarget.querySelector('figcaption').textContent);
+        }
+        
+        // Hàm xử lý khi trang được load
+        function handlePageLoad() {
+            console.log("Page loaded successfully!");
+            addTabIndexToFigures();
+            
+            // Thêm event listeners cho tất cả các figure
+            const figures = document.querySelectorAll('figure');
+            
+            for (let i = 0; i < figures.length; i++) {
+                figures[i].addEventListener('focus', handleFocus);
+                figures[i].addEventListener('blur', handleBlur);
+                figures[i].addEventListener('mouseover', handleMouseOver);
+                figures[i].addEventListener('mouseleave', handleMouseLeave);
+            }
+            
+            console.log("All event listeners added successfully!");
+        }
+        
+        // Thêm event listener khi trang load
+        window.addEventListener('load', handlePageLoad);
+    </script>
+</body>
+</html>
